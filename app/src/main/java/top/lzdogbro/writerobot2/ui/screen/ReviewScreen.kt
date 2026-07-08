@@ -195,8 +195,14 @@ fun ReviewScreen(navController: NavHostController) {
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         // ═══════════════════════════════════════════
-        // 标题 + 服务器信息
+        // 标题
         // ═══════════════════════════════════════════
+        Text(
+            text = "精灵小师-作业批改机器人",
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier.padding(top = 8.dp, bottom = 4.dp),
+        )
         // ═══════════════════════════════════════════
         // 中央区域：相机预览 / 拍摄照片 / 判题结果
         // ═══════════════════════════════════════════
@@ -369,6 +375,16 @@ fun ReviewScreen(navController: NavHostController) {
                 )
             }
         }
+
+        // ═══════════════════════════════════════════
+        // 开发者信息
+        // ═══════════════════════════════════════════
+        Text(
+            text = "开发者：江湾小学 王是",
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(vertical = 4.dp),
+        )
 
         // ═══════════════════════════════════════════
         // 底部按钮（距底栏 3mm ≈ 19dp）

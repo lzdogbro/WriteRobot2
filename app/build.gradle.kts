@@ -16,9 +16,9 @@ android {
     defaultConfig {
         applicationId = "top.lzdogbro.writerobot2"
         minSdk = 26
-        targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 29
+        versionCode = 2
+        versionName = "1.01"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -56,6 +56,9 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+    lint {
+        disable.add("ExpiredTargetSdkVersion")
     }
 }
 
