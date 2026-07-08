@@ -1,6 +1,14 @@
 *.iml
 .gradle
 /local.properties
+# 签名密钥（禁止提交）
+app/release.keystore
+# 临时脚本
+*.ps1
+writerobot.log
+# 图标源文件
+app.png
+t2.jpg
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
@@ -13,3 +21,11 @@
 .externalNativeBuild
 .cxx
 local.properties
+# 签名密钥（禁止提交）
+app/release.keystore
+# 临时脚本
+*.ps1
+writerobot.log
+# 图标源文件
+app.png
+t2.jpg
